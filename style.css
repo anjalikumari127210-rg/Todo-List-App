@@ -1,0 +1,126 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+ html, body{
+    height: 100%;
+    width: 100%;
+    color: black;
+ }
+
+ .container{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   background: linear-gradient(rgb(20, 230, 245), blue);
+ }
+
+ .main{
+   padding-left: 40px;
+   padding-right: 40px;
+    height: fit-content;
+    width: 30vw;
+border: 2px solid blue;
+background-color: aliceblue;
+
+ }
+
+ .main h1{
+   display: flex;
+   justify-content: center;
+   margin: 20px;
+   font-size: 60px;
+ }
+
+
+ .inputBox{
+    height: 8vh;
+    width: 80%;
+ }
+
+ .editBtn{
+    height: 8vh;
+    width: 18%;
+    border: 2px solid blue;
+    font-weight: 900;
+ }
+ .editBtn:hover{
+   background-color: rgb(21, 21, 226);
+   font-weight: 900;
+   color: white;
+ }
+
+ .TodoLI{
+height: 8vh;
+width: 100%;
+border: .2px solid black;
+list-style: none;
+margin: 20px 0px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+
+ }
+
+ .edit{
+    height: 6vh;
+    width: 9%;
+    color: green;
+    font-weight: 700;
+    border: none;
+/* margin-left: 60%; */
+
+ }
+ .edit:hover{
+    background-color: rgb(11, 116, 11);
+    border: .4px solid rgb(2, 54, 2);
+    color: aliceblue;
+    font-weight: 700;
+ }
+ .Del{
+     height: 6vh;
+    width: 9%;
+    color: red;
+    font-weight: 700;
+    border: none;
+    /* margin-left: 20px; */
+ }
+
+  .Del:hover{
+    background-color: rgb(238, 7, 7);
+    border: .4px solid rgb(54, 2, 2);
+    color: aliceblue;
+    font-weight: 700;
+ }
+
+ 
+.count{
+   display: flex;
+   align-items: center;
+   
+}
+
+.countLi{
+ display: flex;
+   align-items: center;
+   margin: 10px 10px;
+}
+
+.clear{
+   background-color: rgb(18, 18, 196);
+   font-weight: 700;
+   font-size: 15px;
+   color: white;
+   border: none;
+
+}
+.clear:hover{
+   background-color: white;
+   color: black;
+   border: .2px solid rgb(214, 212, 212);
+
+}
